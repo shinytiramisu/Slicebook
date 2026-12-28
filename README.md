@@ -1,3 +1,5 @@
+<img src="plugins/slicebook/.claude-plugin/icon.png" alt="Slicebook logo" width="120">
+
 # Slicebook
 
 Slicebook is a Claude plugin that turns a video or a notebook into an interactive 3D lesson. You get a labelled cutaway model you can turn and take apart, a spoken walkthrough, and a short quiz.

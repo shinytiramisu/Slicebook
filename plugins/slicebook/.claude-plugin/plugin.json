@@ -1,7 +1,7 @@
 {
   "name": "slicebook",
   "displayName": "Slicebook",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Turn a video or a notebook into an interactive 3D lesson: labelled cutaway models, a spoken walkthrough and a quiz. Your Google notebook reads the source and writes the lesson, so Claude spends very few tokens.",
   "author": {
     "name": "shinytiramisu",

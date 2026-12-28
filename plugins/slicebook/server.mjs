@@ -9,7 +9,7 @@ import { addSource, ask, disconnect, findNotebook, isConnected, isSetUp, openInB
 import { lessonQuestion } from './skills/explain-in-3d/engine/ask.mjs';
 import { buildFromText } from './skills/explain-in-3d/engine/build.mjs';
 
-const VERSION = '0.1.0';
+const VERSION = '0.1.1';
 const str = (description) => ({ type: 'string', description });
 const folder = str('Where to save. Default: slicebook-lessons in the project.');
 const show = { type: 'boolean', description: 'Open the page in the browser. Default true.' };
