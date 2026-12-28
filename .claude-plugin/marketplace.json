@@ -1,0 +1,12 @@
+{
+  "name": "slicebook",
+  "description": "Interactive 3D lessons from your own notebooks",
+  "owner": { "name": "shinytiramisu" },
+  "plugins": [
+    {
+      "name": "slicebook",
+      "source": "./plugins/slicebook",
+      "description": "Turn a video or a notebook into an interactive 3D lesson. Your notebook does the reading and writing, so Claude spends very few tokens."
+    }
+  ]
+}

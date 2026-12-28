@@ -1,0 +1,18 @@
+{
+  "title": "What is inside the Earth",
+  "summary": "Four layers, sorted by weight when the planet was young and molten.",
+  "objects": [
+    {"id": "earth", "shape": "ball", "r": 2.6, "cut": true, "label": "Earth", "layers": [
+      {"id": "crust", "color": "leaf", "thick": 0.12, "label": "Crust", "about": "The part we live on. Drawn thicker here than it is: to scale it would be thinner than an apple's skin."},
+      {"id": "mantle", "color": "rust", "thick": 1.1, "label": "Mantle", "about": "Solid rock that flows very slowly, a few centimetres a year."},
+      {"id": "outer-core", "color": "orange", "thick": 0.85, "label": "Outer core", "about": "Liquid iron and nickel. Its movement makes the magnetic field."},
+      {"id": "inner-core", "color": "yellow", "thick": 0.53, "label": "Inner core", "about": "A solid iron ball about as hot as the surface of the Sun, kept solid by pressure."}]},
+    {"id": "field", "shape": "ring", "r": 3.4, "thick": 0.04, "turn": [90, 45, 0], "color": "blue", "hidden": true, "label": "Magnetic field", "about": "Shields the planet from the solar wind."}
+  ],
+  "steps": [
+    {"title": "A sliced planet", "look": {"yaw": 45, "pitch": 14}, "say": "Cut a wedge out of the Earth and you see layers. The heaviest material sank to the middle."},
+    {"title": "The mantle moves", "look": {"yaw": 30, "pitch": 18}, "focus": ["mantle"], "say": "Most of the planet is mantle. It is solid rock, yet over millions of years it flows and drags the crust with it."},
+    {"title": "A liquid metal shell", "look": {"yaw": 58, "pitch": 10}, "focus": ["outer-core", "field"], "show": ["field"], "say": "The outer core is liquid iron. As it churns it acts like a dynamo and makes the magnetic field."},
+    {"title": "Hot but solid", "look": {"yaw": 45, "pitch": 8}, "focus": ["inner-core"], "say": "The inner core is hotter still, but the pressure is so high that the iron cannot melt."}
+  ]
+}

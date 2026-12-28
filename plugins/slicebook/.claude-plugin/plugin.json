@@ -1,0 +1,40 @@
+{
+  "name": "slicebook",
+  "displayName": "Slicebook",
+  "version": "0.1.0",
+  "description": "Turn a video or a notebook into an interactive 3D lesson: labelled cutaway models, a spoken walkthrough and a quiz. Your Google notebook reads the source and writes the lesson, so Claude spends very few tokens.",
+  "author": {
+    "name": "shinytiramisu",
+    "url": "https://github.com/shinytiramisu"
+  },
+  "homepage": "https://github.com/shinytiramisu/notebooklm",
+  "repository": "https://github.com/shinytiramisu/notebooklm",
+  "license": "MIT",
+  "keywords": [
+    "3d",
+    "learning",
+    "video",
+    "notebook",
+    "explainer"
+  ],
+  "userConfig": {
+    "google_client_id": {
+      "type": "string",
+      "title": "Google OAuth client ID",
+      "description": "From a Google Cloud OAuth client of type Desktop app. Leave empty to use the copy and paste way, which needs no setup."
+    },
+    "google_client_secret": {
+      "type": "string",
+      "title": "Google OAuth client secret",
+      "description": "The secret shown next to that client ID. It is kept in Claude Code's credential store.",
+      "sensitive": true
+    }
+  },
+  "network": {
+    "hosts": [
+      "accounts.google.com",
+      "oauth2.googleapis.com",
+      "notebook.googleapis.com"
+    ]
+  }
+}

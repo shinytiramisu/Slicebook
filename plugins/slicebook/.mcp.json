@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "slicebook": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/server.mjs"],
+      "env": {
+        "SLICEBOOK_CLIENT_ID": "${user_config.google_client_id}",
+        "SLICEBOOK_CLIENT_SECRET": "${user_config.google_client_secret}",
+        "SLICEBOOK_DATA": "${CLAUDE_PLUGIN_DATA}"
+      }
+    }
+  }
+}

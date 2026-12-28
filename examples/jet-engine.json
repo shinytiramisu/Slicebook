@@ -1,0 +1,27 @@
+{
+  "title": "How a jet engine makes thrust",
+  "summary": "Suck, squeeze, bang, blow: four jobs, one after another, along a single spinning shaft.",
+  "objects": [
+    {"id": "casing", "shape": "cylinder", "axis": "x", "r": 1.75, "r2": 1.75, "h": 7.4, "hole": 0.93, "cut": true, "color": "silver", "label": "Casing", "about": "Holds the pressure in and guides the air from front to back."},
+    {"id": "shaft", "shape": "cylinder", "axis": "x", "r": 0.16, "h": 8, "color": "slate", "label": "Shaft", "about": "Joins the turbine at the back to the compressor and fan at the front."},
+    {"id": "spool", "shape": "group", "spin": 90, "spinAxis": "x"},
+    {"id": "fan", "shape": "block", "in": "spool", "size": [0.12, 1.25, 0.42], "turn": [0, 35, 0], "at": [-3.3, 0, 0], "color": "blue", "repeat": {"ring": 14, "radius": 0.95, "axis": "x"}, "label": "Fan", "about": "Pulls air in. In an airliner most of this air goes around the core and gives most of the push."},
+    {"id": "hub", "shape": "cylinder", "in": "spool", "axis": "x", "r": 0.42, "r2": 0.02, "h": 0.8, "at": [-3.7, 0, 0], "turn": [0, 180, 0], "color": "navy"},
+    {"id": "comp-a", "shape": "block", "in": "spool", "size": [0.1, 0.85, 0.24], "at": [-2, 0, 0], "color": "teal", "repeat": {"ring": 20, "radius": 0.95, "axis": "x"}, "label": "Compressor", "about": "Rows of small blades squeeze the air to about forty times normal pressure."},
+    {"id": "comp-b", "shape": "block", "in": "spool", "size": [0.1, 0.65, 0.22], "at": [-1.4, 0, 0], "color": "teal", "repeat": {"ring": 22, "radius": 0.9, "axis": "x"}},
+    {"id": "comp-c", "shape": "block", "in": "spool", "size": [0.1, 0.5, 0.2], "at": [-0.8, 0, 0], "color": "teal", "repeat": {"ring": 24, "radius": 0.85, "axis": "x"}},
+    {"id": "burner", "shape": "ring", "axis": "x", "r": 1.02, "thick": 0.36, "at": [0.5, 0, 0], "color": "orange", "glass": true, "label": "Combustion chamber", "about": "Fuel is sprayed into the squeezed air and burned. The gas gets hot and wants to expand."},
+    {"id": "flame", "shape": "dots", "size": [0.7, 2.4, 2.4], "at": [0.5, 0, 0], "r": 0.09, "count": 40, "speed": 6, "color": "yellow", "hidden": true},
+    {"id": "turbine", "shape": "block", "in": "spool", "size": [0.14, 0.95, 0.3], "turn": [0, -30, 0], "at": [1.9, 0, 0], "color": "red", "repeat": {"ring": 18, "radius": 0.9, "axis": "x"}, "label": "Turbine", "about": "The hot gas spins it like a windmill. That turns the shaft, which drives everything in front."},
+    {"id": "cold", "shape": "stream", "path": [[-5.6, 1.3, 0.9], [-3.4, 1.05, 0.75], [-1.4, 0.95, 0.65], [0, 0.8, 0.6]], "count": 14, "r": 0.09, "speed": 1.4, "color": "sky", "label": "Cold air in"},
+    {"id": "hot", "shape": "stream", "path": [[0.9, 0.8, 0.6], [2, 0.8, 0.6], [3.8, 0.6, 0.45], [6, 0.5, 0.4]], "count": 16, "r": 0.12, "speed": 4, "color": "amber", "hidden": true, "label": "Hot gas out"}
+  ],
+  "steps": [
+    {"title": "Suck", "look": "front-left", "focus": ["fan", "hub", "cold"], "say": "The spinning fan pulls in air, about a squash court of it every second."},
+    {"title": "Squeeze", "look": {"yaw": -8, "pitch": 14}, "focus": ["comp-a", "comp-b", "comp-c"], "say": "Row after row of blades packs the air into less and less space. It gets hot just from being squeezed."},
+    {"title": "Bang", "look": {"yaw": 14, "pitch": 16}, "focus": ["burner", "flame"], "show": ["flame"], "say": "Fuel burns in the squeezed air. The gas now needs far more room than it has."},
+    {"title": "Blow", "look": "front-right", "focus": ["turbine", "shaft", "hot"], "show": ["hot"], "move": {"spool": {"spin": 320}}, "say": "The gas rushes out of the back and spins the turbine on its way. The turbine keeps the fan and compressor turning."},
+    {"title": "All together", "look": "iso", "say": "Air goes in slow and comes out fast. Throwing it backwards pushes the engine, and the plane, forwards."}
+  ],
+  "quiz": [{"q": "What turns the compressor?", "options": ["An electric motor", "The turbine, through the shaft", "The wind"], "answer": 1, "why": "Hot gas spins the turbine, and the shaft carries that motion forward."}]
+}
