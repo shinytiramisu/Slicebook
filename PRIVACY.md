@@ -10,4 +10,4 @@ Slicebook runs on your computer. It has no server, no analytics and no accounts 
 
 **Access:** Slicebook asks Google for one permission, to use your notebooks. Ask Claude to disconnect NotebookLM to withdraw it and delete the saved sign-in, or remove it at myaccount.google.com/connections.
 
-Questions: https://github.com/shinytiramisu/notebooklm/issues
+Questions: https://github.com/shinytiramisu/Slicebook/issues

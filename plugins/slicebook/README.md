@@ -5,7 +5,7 @@ Turns a video or a notebook into an interactive 3D lesson: a labelled cutaway mo
 Install:
 
 ```
-/plugin install slicebook --marketplace shinytiramisu/notebooklm
+/plugin install slicebook --marketplace shinytiramisu/Slicebook
 ```
 
 Try:
@@ -16,4 +16,4 @@ Try:
 
 Ask Claude to "connect my NotebookLM" to set up the Google sign-in once, or ask for "the way without setup" to copy and paste instead. It needs Node.js 20.11 or later.
 
-It sends the address or transcript you give it, and your questions, to your own Google account and nowhere else. [Full guide](https://github.com/shinytiramisu/notebooklm) and [privacy](https://github.com/shinytiramisu/notebooklm/blob/main/PRIVACY.md).
+It sends the address or transcript you give it, and your questions, to your own Google account and nowhere else. [Full guide](https://github.com/shinytiramisu/Slicebook) and [privacy](https://github.com/shinytiramisu/Slicebook/blob/main/PRIVACY.md).

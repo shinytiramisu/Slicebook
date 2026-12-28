@@ -9,10 +9,10 @@ Your own Google notebook (NotebookLM, now called Gemini Notebook) reads the sour
 In Claude Code:
 
 ```
-/plugin install slicebook --marketplace shinytiramisu/notebooklm
+/plugin install slicebook --marketplace shinytiramisu/Slicebook
 ```
 
-It needs Claude Code 2.1.275 or later and Node.js 20.11 or later. On an older Claude Code, run `/plugin marketplace add shinytiramisu/notebooklm` and then `/plugin install slicebook@slicebook`.
+It needs Claude Code 2.1.275 or later and Node.js 20.11 or later. On an older Claude Code, run `/plugin marketplace add shinytiramisu/Slicebook` and then `/plugin install slicebook@slicebook`.
 
 ## Try it
 
