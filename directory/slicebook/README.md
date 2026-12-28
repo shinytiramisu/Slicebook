@@ -8,7 +8,7 @@ For a video or web page, your own notebook in NotebookLM (now called Gemini Note
 
 - "I want this video in an interactive manner: https://www.youtube.com/watch?v=..."
 - "Show me in 3D how a jet engine works."
-- "Make a 3D lesson about what is inside the Earth, for a 10-year-old."
+- "Make a 3D lesson about what is inside the Earth, for a complete beginner."
 - "In that lesson, make the mantle blue and add a step about earthquakes."
 
 ## In the lesson
