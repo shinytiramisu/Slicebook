@@ -1,0 +1,15 @@
+{
+  "name": "slicebook",
+  "displayName": "Slicebook",
+  "version": "0.1.1",
+  "description": "Turn a video, a notebook or any topic into an interactive 3D lesson: labelled cutaway models, a spoken walkthrough and a quiz. Your own notebook can write the lesson, so Claude spends very few tokens.",
+  "author": { "name": "shinytiramisu", "url": "https://github.com/shinytiramisu" },
+  "homepage": "https://github.com/shinytiramisu/Slicebook",
+  "repository": "https://github.com/shinytiramisu/Slicebook",
+  "documentationUrl": "https://github.com/shinytiramisu/Slicebook#readme",
+  "supportUrl": "https://github.com/shinytiramisu/Slicebook/issues",
+  "privacyPolicyUrl": "https://github.com/shinytiramisu/Slicebook/blob/main/PRIVACY.md",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": ["3d", "learning", "video", "notebook", "explainer"]
+}

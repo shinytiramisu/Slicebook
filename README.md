@@ -8,7 +8,12 @@ Your own Google notebook (NotebookLM, now called Gemini Notebook) reads the sour
 
 ## Install
 
-In Claude Code:
+There are two versions of Slicebook in this repository:
+
+- **Full** (`plugins/slicebook`) can connect to your notebooks and do everything by itself. It runs a small program on your computer, so it needs Claude Code there.
+- **Directory** (`directory/slicebook`) has no such program. You copy a question into NotebookLM and paste the reply back. This is the version for Claude's plugin directory.
+
+To install the full version in Claude Code:
 
 ```
 /plugin install slicebook --marketplace shinytiramisu/Slicebook
@@ -48,6 +53,8 @@ The page is a single file that works offline, so you can send it to someone.
 Slicebook has no server and collects nothing. See [PRIVACY.md](PRIVACY.md).
 
 ## For developers
+
+Both versions share one 3D engine. Change it in `plugins/slicebook`, then run `node scripts/sync.mjs`.
 
 `node --test tests/*.test.mjs` runs the tests. They use a stand-in for Google, so no account is needed. Lessons to look at are in `examples/`:
 

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{TITLE}}</title>
+<style>{{STYLE}}</style>
+</head>
+<body>
+<main id="app">
+  <section id="rail">
+    <header>
+      <h1 id="title"></h1>
+      <p id="summary"></p>
+      <a id="source" target="_blank" rel="noopener" hidden></a>
+    </header>
+    <ol id="steps"></ol>
+    <details id="partsBox"><summary>All parts</summary><div id="parts"></div></details>
+  </section>
+  <section id="stage" aria-label="3D model. Drag to turn it, tap a part to read about it.">
+    <canvas id="scene"></canvas>
+    <canvas id="ink"></canvas>
+    <button id="reset" type="button" hidden>Reset view</button>
+    <p id="busy" role="status" hidden><span id="busyWord"></span></p>
+    <aside id="card" aria-live="polite" hidden>
+      <button id="cardClose" type="button" aria-label="Close">×</button>
+      <h2 id="cardHead"></h2>
+      <p id="cardBody"></p>
+      <div id="cardButtons"></div>
+    </aside>
+  </section>
+  <footer>
+    <button id="play" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="go" d="M5 3l12 7-12 7z"/><path class="wait" d="M5 3h3.6v14H5zM11.4 3H15v14h-3.6z"/></svg><span id="playWord">Play</span></button>
+    <div id="track"><div id="ticks" aria-hidden="true"></div><input id="time" type="range" min="0" max="1" step="0.002" value="0" aria-label="Move through the lesson"></div>
+    <div id="tools">
+      <button id="voice" type="button" aria-pressed="true">Voice</button>
+      <button id="test" type="button">Test me</button>
+      <button id="save" type="button">Save video</button>
+      <button id="mode" type="button">Dark</button>
+    </div>
+  </footer>
+</main>
+<section id="paste" hidden>
+  <h1>Make a lesson from a notebook</h1>
+  <p>Add your video to a notebook in NotebookLM, then ask it this question.</p>
+  <input id="focus" type="text" placeholder="What should it explain? (optional)" aria-label="What should it explain?">
+  <button id="copyAsk" type="button">Copy the question</button>
+  <pre id="ask" hidden>{{QUESTION}}</pre>
+  <p>Paste the whole reply here. Extra text around it is fine.</p>
+  <textarea id="pasteText" rows="10" spellcheck="false" aria-label="Notebook reply"></textarea>
+  <p id="pasteError" role="alert" hidden></p>
+  <button id="pasteOpen" type="button">Open in 3D</button>
+</section>
+<script type="application/json" id="lesson">{{LESSON}}</script>
+<script>{{SCRIPT}}</script>
+</body>
+</html>
